@@ -75,3 +75,9 @@ type PointerFieldStruct struct {
     Name *string `valid:"required;dive;alpha"`
 }
 ```
+
+## License
+
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+Original modifications and additions in this repository are licensed under the [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE). Portions derived from upstream projects remain under the MIT License; see [LICENSE-MIT](LICENSE-MIT) and [NOTICE](NOTICE).
